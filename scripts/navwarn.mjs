@@ -14,7 +14,7 @@ import { writeFileSync, readFileSync, existsSync, mkdirSync, readdirSync, unlink
 import { createHash } from 'node:crypto';
 
 const ROMAN = ['', 'I', 'II', 'III', 'IV', 'V', 'VI', 'VII', 'VIII', 'IX', 'X', 'XI', 'XII', 'XIII', 'XIV', 'XV', 'XVI', 'XVII', 'XVIII', 'XIX', 'XX', 'XXI'];
-const UA = "MarinersGuidePH-navwarn/1.0 (+https://jaojanier.github.io/marinersguide-navwarn)";
+const UA = "MarinersGuidePH-navwarn/1.0 (+https://superman2480.github.io/marinersguide-navwarn)";
 const HEAD = /^(.+?\S)\s{2,}(\d{4}-\d\d-\d\d \d\d:\d\d) UTC\s*$/;
 
 async function get(url, tries = 3) {
